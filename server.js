@@ -173,10 +173,10 @@ app.get('/login', (req, res) => {
 <html lang="en">
 <head>
   <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Manager - Login</title><style>${authStyles}</style>
+  <title>Valutmgr</title><style>${authStyles}</style>
 </head>
 <body>
-  <h1>Link &amp; Password Manager</h1><h2>Login</h2>
+  <h1>Valutmgr</h1><h2>Login</h2>
   ${req.query.error ? `<div class="error">${escapeHTML(decodeURIComponent(req.query.error))}</div>` : ''}
   ${req.query.success ? `<div style="color:green;font-size:13px;margin-bottom:10px;">${escapeHTML(decodeURIComponent(req.query.success))}</div>` : ''}
   <form action="/login" method="POST">
