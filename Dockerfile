@@ -1,7 +1,6 @@
 FROM node:22-alpine
 WORKDIR /app
-COPY package*.json ./
-RUN npm ci --omit=dev
 COPY server.js .
+RUN npm init -y && npm install express mongoose express-session bcryptjs dotenv
 USER node
-CMD ["npm", "start"]
+CMD ["node", "server.js"]
