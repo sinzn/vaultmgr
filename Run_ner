@@ -1,0 +1,6 @@
+npm init -y
+npm install express mongoose express-session bcryptjs dotenv
+npm start
+
+docker build -t vault-manager .
+docker run -d --name vault-manager -p 3000:3000 --env-file .env vault-manager
