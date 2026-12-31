@@ -1,0 +1,15 @@
+{
+  "name": "vaultmgr",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.0",
+    "express": "^5.0.0",
+    "express-session": "^1.18.0",
+    "mongoose": "^9.0.0"
+  }
+}
