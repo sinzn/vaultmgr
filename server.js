@@ -212,7 +212,7 @@ app.get('/register', (req, res) => {
   <title>Manager - Register</title><style>${authStyles}</style>
 </head>
 <body>
-  <h1>Link &amp; Password Manager</h1><h2>Register</h2>
+  <h1>Valutmgr</h1><h2>Register</h2>
   ${req.query.error ? `<div class="error">${escapeHTML(decodeURIComponent(req.query.error))}</div>` : ''}
   <form action="/register" method="POST">
     <div class="form-group"><label for="email">Email:</label><input type="email" id="email" name="email" required></div>
@@ -310,7 +310,7 @@ app.get('/', requireAuth, async (req, res) => {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Link &amp; Password Manager</title>
+  <title>Valutmgr</title>
   <style>
     body { font-family: "Times New Roman", Times, serif; text-align: center; margin-top: 25px; background: #fff; color: #000; }
     h1 { margin: 0 0 5px; font-size: 24px; }
@@ -356,7 +356,7 @@ app.get('/', requireAuth, async (req, res) => {
   </style>
 </head>
 <body>
-  <h1>Link &amp; Password Manager</h1>
+  <h1>Valutmgr</h1>
   <div class="meta-nav">
     Logged in as <strong>${escapeHTML(email)}</strong> | <a href="/logout">Logout</a>
   </div>
